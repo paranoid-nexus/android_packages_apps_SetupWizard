@@ -5,4 +5,5 @@
 -->
 <resources>
     <color name="divider">#40ffffff</color>
+    <color name="nexus_logo_color">#ffffff</color>
 </resources>
