@@ -21,6 +21,7 @@
     <color name="materialColorOnPrimary">@*android:color/system_on_primary_light</color>
 
     <color name="finish_swipe_arrow">#82D5C7</color>
+    <color name="nexus_logo_color">#000000</color>
 
     <!-- TV -->
     <color name="tv_background">#000000</color>

@@ -10,4 +10,5 @@
 
     <color name="materialColorPrimary">@*android:color/system_primary_dark</color>
     <color name="materialColorOnPrimary">@*android:color/system_on_primary_dark</color>
+    <color name="nexus_logo_color">#ffffff</color>
 </resources>
